@@ -1,0 +1,18 @@
+body { text-align: center; font-family: Arial; margin-top: 100px; background: lightyellow; }
+h1 { color: blue; }
+button { padding: 10px 20px; background: rgb(39, 207, 62); color: white; border-radius: 10px;border: none;}
+input { padding: 10px; width: 250px; border: 1px solid gray; border-radius: 8px; }
+p {padding: 10px 20px;color: rgb(216, 128, 13);}
+success-box{
+    background: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #ccc;
+    width: 300px;
+    margin: 100px auto;
+}
+.success-box h1{
+    color: green;
+    font-size: 22px;
+}

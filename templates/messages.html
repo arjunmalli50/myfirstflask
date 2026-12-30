@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>Messages</title>
+</head>
+<body>
+{% if not cleared %}    
+<h1>Received Messages</h1>
+{% endif %}
+{% if cleared %}
+    <div class="success-box">
+        <div style="font-size:40px;">✅</div>
+        <h1>All Messages Cleared!</h1>
+        <p>Ellam Messages-um Azhichachu.</p>
+    </div>
+{% endif %}
+<a href="/clear" style="background:red; color:white; padding:8px 15px; border-radius:8px; text-decoration:none;">clear All</a>
+<br><br>
+{% for m in all %}
+ <div style="background:white; padding:12px; border-radius:10px; width:320px; margin:10px auto; text-align:left; box-shadow: 0 2px 5px #ccc; display:flex; justify-content:space-between; align-items:center;">
+    <span>{{ m }}</span>
+    <a href="/delete/{{ loop.index0 }}" style="background:red; color:white; padding:5px 10px; border-radius:5px; text-decoration:none; font-size:12px;">X</a>
+</div>
+{% endfor %}
+
+<br>
+<a href="/">Go To Home Page</a>
+
+</body>
+</html>

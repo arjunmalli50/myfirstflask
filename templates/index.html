@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>First Flask Website</title>
+</head>
+<body>
+<h1>Vanakkam! Naan Mallikarjunan</h1>
+<p>Send Message Here!</p>
+<form action="/contact" method="POST">
+  <input type="text" name="NAME" placeholder="Unga peru" required><br><br>
+  <input type="text" name="msg" placeholder="Unga message" required><br><br>
+  <button type="submit">Click</button>
+</form>
+{% if sent %}
+    <div class="success-box">
+        <div style="font-size:30px;">✅</div>
+        <h1>Thankyou for feedback</h1>
+        <p>Thank you {{ name }} for your message.</p>
+        <a href="/">Go To Home Page</a>
+    </div>
+{% endif %}
+</body>
+</html>
